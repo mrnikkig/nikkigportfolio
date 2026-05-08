@@ -1,0 +1,5 @@
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data:; frame-src https://www.youtube.com https://youtube.com https://www.instagram.com https://www.tiktok.com; media-src 'self' data: blob:;"
+    Permissions-Policy = "autoplay=*, fullscreen=*"
